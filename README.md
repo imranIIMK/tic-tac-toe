@@ -1,57 +1,45 @@
-# Tic Tac Toe — World Cup Celebration UI
+# Tic Tac Toe — Local Demo (Fireworks Celebration)
 
-A responsive, accessible Tic Tac Toe web app with dramatic World Cup–style ribbon celebrations, confetti, and series tracking (first-to-3). Built with plain HTML, CSS, and JavaScript — no frameworks.
+A lightweight Tic Tac Toe web app built with plain HTML, CSS, and JavaScript. The celebration effect uses an optimized canvas-based fireworks system (replaces the previous ribbon/confetti UI).
 
-## Demo / UX Walkthrough
-- Open `index.html` in a browser.
-- Click any empty cell to place your move. X goes first.
-- Play until a player wins or the board ties. When a player wins the round:
-  - The winning row/column/diagonal is highlighted.
-  - The app updates scores and series tallies.
-  - A full-screen celebration runs: ribbons fly, confetti falls, and a short sound plays.
-- Use `Next Round` (appears after a result) to continue the series, or `Restart Round` to replay the current round.
-- `Reset Series` resets the first-to-3 tally.
+## Quick start
 
-## Demo Preview
-Below is a lightweight animated preview (SVG) showing the ribbon flair used in the celebration. It scales responsively in the README.
+- Open `index.html` in a modern browser (double-click or serve the folder).
+- Play the game — a fireworks celebration triggers on a win.
 
-![Demo preview](assets/demo.svg)
+## Developer notes
 
+- The fireworks overlay is `fireworks-canvas` and is implemented in `script.js`.
+- Useful dev helpers (open the browser console):
+  - `celebrate()` — play the celebration and sound.
+  - `spawnExplosion(x, y, hue, count)` — spawn a single burst programmatically.
+  - `resetCelebration()` — immediately stop and clear the celebration.
 
-## Features
-- Responsive, mobile-friendly layout using CSS `clamp()` and media queries.
-- Series tracking (first-to-3) with visual highlights.
-- Full-screen, performant ribbon animation and confetti celebration.
-- Lightweight: single HTML file plus separate `styles.css` and `script.js`.
+## Local checks
 
-## Install & Run Locally
-1. Clone or download this repo.
-2. Open `index.html` in any modern browser (no build step required).
-
-For a developer workflow (live reloading):
+Syntax check (requires Node.js):
 
 ```bash
-# Serve from a simple static server (Python example)
-python3 -m http.server 8000
-# Then open http://localhost:8000 in your browser
+node --check script.js
 ```
 
-## Development notes
-- Files of interest:
-  - `index.html` — page structure and controls
-  - `styles.css` — layout and animations (confetti, ribbons, winner highlight)
-  - `script.js` — game logic, series tracking, celebration launch/cleanup
-- Celebration logic is centralized in `script.js` with `launchRibbons()` and `launchConfetti()`.
+## Files changed
 
-## Customization
-- To change ribbon colors, tweak the HSL ranges in `createRibbonPiece()` inside `script.js`.
-- To tune animation durations or counts, adjust `launchRibbons()` and `launchConfetti()` parameters.
+- `index.html` — replaced the ribbons container with a canvas overlay.
+- `styles.css` — added canvas overlay styles.
+- `script.js` — removed DOM ribbon code, replaced with optimized canvas fireworks, tuned audio and cleanup.
 
-## Git / Publishing
-This repo is ready to be committed locally. To publish on GitHub:
+## Git
 
-1. Create a new repository on GitHub named `tic-tac-toe` (or another name you prefer).
-2. Add the remote and push:
+To commit and push these changes locally:
+
+```bash
+git add -A
+git commit -m "Replace ribbons with optimized canvas fireworks and update README"
+git push
+```
+
+If `git push` fails because no remote is set, add your remote and push:
 
 ```bash
 git remote add origin https://github.com/<your-username>/tic-tac-toe.git
@@ -59,10 +47,7 @@ git branch -M main
 git push -u origin main
 ```
 
-If you prefer, you can use the GitHub CLI to create and push in one step (`gh repo create`).
-
-## License
-MIT — feel free to reuse and adapt.
+If you'd like, I can attempt the commit and push from here. If your environment requires authentication, you may need to provide credentials locally.
 
 ---
-If you want, I can (1) create the initial local Git commit now, and (2) either attempt to create the remote repository using your GitHub account (if you provide a token or authenticate), or provide the exact push commands you can run locally. Which do you prefer?
+If you want me to proceed with committing and pushing now, say "Please commit and push" and I'll attempt it.
