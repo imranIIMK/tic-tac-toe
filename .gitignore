@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+.vscode/
+/.cache
+dist/
+*.swp
+env/
+venv/
