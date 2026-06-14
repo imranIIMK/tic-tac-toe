@@ -12,6 +12,12 @@ A responsive, accessible Tic Tac Toe web app with dramatic World Cup–style rib
 - Use `Next Round` (appears after a result) to continue the series, or `Restart Round` to replay the current round.
 - `Reset Series` resets the first-to-3 tally.
 
+## Demo Preview
+Below is a lightweight animated preview (SVG) showing the ribbon flair used in the celebration. It scales responsively in the README.
+
+![Demo preview](assets/demo.svg)
+
+
 ## Features
 - Responsive, mobile-friendly layout using CSS `clamp()` and media queries.
 - Series tracking (first-to-3) with visual highlights.
