@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Tic Tac Toe</h1>
+      <p class="subtitle">Click a square to place your move. X goes first.</p>
+    </header>
+
+    <section class="status-panel">
+      <div class="status-group">
+        <div class="status">Current turn: <span id="current-player">X</span></div>
+        <div class="message" id="message">Tap a square to begin.</div>
+      </div>
+    </section>
+
+    <div class="board" id="board">
+      <button class="cell" data-index="0"></button>
+      <button class="cell" data-index="1"></button>
+      <button class="cell" data-index="2"></button>
+      <button class="cell" data-index="3"></button>
+      <button class="cell" data-index="4"></button>
+      <button class="cell" data-index="5"></button>
+      <button class="cell" data-index="6"></button>
+      <button class="cell" data-index="7"></button>
+      <button class="cell" data-index="8"></button>
+    </div>
+
+    <section class="controls-panel">
+      <div class="controls-left">
+        <button id="next-round-button" class="hidden">Next Round</button>
+      </div>
+      <div class="controls-right">
+        <button id="reset-button">Restart Round</button>
+        <button id="reset-series-button">Reset Series</button>
+      </div>
+    </section>
+
+    <section class="scoreboard">
+      <div>Score</div>
+      <div class="scores">
+        <div class="score-item" id="score-x-container">X: <span id="score-x">0</span></div>
+        <div class="score-item" id="score-o-container">O: <span id="score-o">0</span></div>
+        <div class="score-item" id="score-ties-container">Ties: <span id="score-ties">0</span></div>
+      </div>
+      <div class="series-panel">
+        <div class="series-label">Series (First to 3)</div>
+        <div class="series-scores">
+          <div class="series-item" id="series-x">X: 0</div>
+          <div class="series-item" id="series-o">O: 0</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="confetti" aria-hidden="true"></div>
+  <div id="ribbons" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
